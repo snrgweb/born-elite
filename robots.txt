@@ -1,0 +1,2 @@
+# Sitemap discovery
+Sitemap: https://born-elite.com/sitemap.xml
